@@ -1,4 +1,3 @@
-``[README.md](https://github.com/user-attachments/files/35937043/README.md)
 # E-Commerce Order Fulfillment and Warehouse Logistics Management System
 
 A C# (.NET 8) console application for the Data Structures and Algorithms Major Course Output (MCO).
