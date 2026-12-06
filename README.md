@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/35937043/README.md)
+``[README.md](https://github.com/user-attachments/files/35937043/README.md)
 # E-Commerce Order Fulfillment and Warehouse Logistics Management System
 
 A C# (.NET 8) console application for the Data Structures and Algorithms Major Course Output (MCO).
@@ -56,3 +56,5 @@ docs/               Technical report, debugging and testing log, defense slides
 ## Documentation
 
 The full analysis, test log and presentation are in the [`docs`](docs) folder.
+
+## File descriptions
